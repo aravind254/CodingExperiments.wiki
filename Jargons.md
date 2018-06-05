@@ -1,0 +1,15 @@
+1. Jargons
+2. RabbitMq - Open Source Message Broker ( Uses pub/sub model) https://www.cloudamqp.com/blog/2015-05-18-part1-rabbitmq-for-beginners-what-is-rabbitmq.html
+3. Cassandra - Database
+4. Pub/sub model - Publish Subscribe message passing model.
+5. MicroServices - Its a Software development technique that structures an application as a collection of lossely coupled services ( a collection of processes working together and talkig over HTTP)
+6. Hadoop
+7. Splunk
+8. Apache Kafka
+9. Apache ZooKeeper
+10. Elastic search cluster:  Elasticsearch is a popular open source search server that is used for real-time distributed search and analysis of data. When used for anything other than development, Elasticsearch should be deployed across multiple servers as a cluster, for the best performance, stability, and scalability.
+11. Real-Time Messaging Protocol (RTMP) was initially a proprietary protocol developed by Macromedia for streaming audio, video and data over the Internet
+12. MPEG-DASH (Dynamic Adaptive Streaming over HTTP).
+13. Thundering herd problem
+14.PoP - Points of Presence An Internet point of presence typically houses servers, routers, network switches, multiplexers, and other network interface equipment. It is typically located in a data center.
+15.HTTP Proxy
