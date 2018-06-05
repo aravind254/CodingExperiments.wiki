@@ -1,0 +1,2 @@
+1) Excellent Article on System Design Approach: https://www.hiredintech.com/classrooms/system-design/lesson/60
+2) Excellent Basic video by Harvard prof on scalability: https://www.youtube.com/watch?v=-W9F__D3oY4&list=PLmhRNZyYVpDmLpaVQm3mK5PY5KB_4hLjE&index=10
