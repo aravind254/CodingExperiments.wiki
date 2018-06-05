@@ -1,3 +1,6 @@
+Scalability Sharding  based on on YouTube: https:  www.youtube.com watch?v=p3ytSdUQZzA
+
+
 Persistence/Storage
 
 Key questions to ask yourself?
