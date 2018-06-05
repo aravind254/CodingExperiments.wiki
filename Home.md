@@ -181,7 +181,7 @@ CloudSQL to use all active listing  ( in memory in same machine and would be ver
 Once a listing is old you can move this to DataStore ( Archives)
 
 
-Introduction to NoSQL
+****Introduction to NoSQL****
 https://www.youtube.com/watch?v=qI_g07C_Q5I
 
 
