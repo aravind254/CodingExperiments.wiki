@@ -4,3 +4,5 @@
 4) Kafka Vs RabbitMQ 
 * https://content.pivotal.io/blog/understanding-when-to-use-rabbitmq-or-apache-kafka
 * https://jack-vanlightly.com/blog/2017/12/3/rabbitmq-vs-kafka-series-introduction
+5) Zookeeper basics,
+* https://www.tutorialspoint.com/zookeeper/index.htm
