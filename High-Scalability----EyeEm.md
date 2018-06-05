@@ -1,0 +1,4 @@
+http://highscalability.com/blog/2017/10/23/one-model-at-a-time-integrating-and-running-deep-learning-mo.html
+
+
+Lessons learned: a) If Strict response time requirements are needed then using a message queue may not be good enough especially if there are limited consumers. So GateKeeping might be critical to guarantee response time to users (Gatekeeping is simply limiting the number of outstanding requests) If outstanding request increase beyond a certain threshold then simply return HTTP error code 429 to the user ( too many requests). This can then be used to retry and in turn reroute to a different server possible having less outstanding requests. b) Consider Batching work together to increase productivity.
