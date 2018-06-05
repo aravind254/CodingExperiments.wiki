@@ -34,6 +34,7 @@ Graph breaks down the data into small chunks that have Graph like relationship a
 
 * But one thing to note is that if the aggregate type changes  or new aggregate type is needed( for example from order_id to Product (each order can have a different product)) then this requires some work to recompute the data based on product aggregate using mapReduce feature offered by NoSQL.
 
+# Consistency vs availability
 
 CAP theorem - > When network partitioning happens ( i.e network disconnect which happens a lot with distributed systems ) then you need to choose between consistency and Availability.
 
