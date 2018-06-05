@@ -2,5 +2,5 @@
 2) Excellent Basic video by Harvard prof on scalability: https://www.youtube.com/watch?v=-W9F__D3oY4&list=PLmhRNZyYVpDmLpaVQm3mK5PY5KB_4hLjE&index=10
 3) Good Article on sharding: http://highscalability.com/blog/2009/8/6/an-unorthodox-approach-to-database-design-the-coming-of-the.html
 4) Kafka Vs RabbitMQ 
-https://content.pivotal.io/blog/understanding-when-to-use-rabbitmq-or-apache-kafka
-https://jack-vanlightly.com/blog/2017/12/3/rabbitmq-vs-kafka-series-introduction
+* https://content.pivotal.io/blog/understanding-when-to-use-rabbitmq-or-apache-kafka
+* https://jack-vanlightly.com/blog/2017/12/3/rabbitmq-vs-kafka-series-introduction
