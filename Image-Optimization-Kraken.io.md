@@ -1,0 +1,1 @@
+http://highscalability.com/blog/2016/6/15/the-image-optimization-technology-that-serves-millions-of-re.html
