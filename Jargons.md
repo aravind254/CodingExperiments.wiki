@@ -11,5 +11,5 @@
 11. Real-Time Messaging Protocol (RTMP) was initially a proprietary protocol developed by Macromedia for streaming audio, video and data over the Internet
 12. MPEG-DASH (Dynamic Adaptive Streaming over HTTP).
 13. Thundering herd problem
-14.PoP - Points of Presence An Internet point of presence typically houses servers, routers, network switches, multiplexers, and other network interface equipment. It is typically located in a data center.
+14.  PoP - Points of Presence An Internet point of presence typically houses servers, routers, network switches, multiplexers, and other network interface equipment. It is typically located in a data center.
 15.HTTP Proxy
