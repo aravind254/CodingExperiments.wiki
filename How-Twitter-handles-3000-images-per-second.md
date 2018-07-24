@@ -1,0 +1,1 @@
+http://highscalability.com/blog/2016/4/20/how-twitter-handles-3000-images-per-second.html
