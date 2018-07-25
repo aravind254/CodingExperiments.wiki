@@ -9,4 +9,4 @@ For the entire upload of a image session assign an ID. Also split the images int
 This is especially helpful in case of poor networks.
 
 3) Have TTL associated with Variants of images on BlobStore. This can save a lot of space and money.
-
+BlobStore is a Key-Value store that allows to store static content like images, videos etc.
