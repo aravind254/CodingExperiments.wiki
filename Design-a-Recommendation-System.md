@@ -17,7 +17,7 @@ Implicit inputs: (more important for interviews)
  a)  If a video was watched only partially this could be a negative sign.
  b)  Given a list of recommended videos, if a user clicks one over the other then this could be a sign and could be feedback to the recommendation system.
 
-2)Infrastructure: System can be split into online/offline.
+Infrastructure: System can be split into online/offline.
 a) Offline pipeline can create a list of similar videos based on title, author, likes etc or based on collaborative filtering etc
 b) When user goes online, the data can be fetched from Offline pipeline. This data can then be filtered based on users recent action like videos watches recently.
 
