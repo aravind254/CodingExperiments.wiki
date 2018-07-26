@@ -8,5 +8,5 @@ http://blog.gainlo.co/index.php/2016/02/17/system-design-interview-question-how-
 4) How to implement the @ feature and retweet feature?
 5) How to list Trending Topics? (High Freq Tweets in the past N Hours, Ranking these could be based on other factors like retweets, likes, popularity of the author etc)
 6) Who to Follow? (Could be celebrities, Followers of Followers etc)
-7) How to design Moments?
+7) How to design Moments? ( Categorize tweets/Articles into sports/politics etc. Next rank these)
 8) How to design Search feature in Twitter? (Indexing,Ranking,Retrieval)
