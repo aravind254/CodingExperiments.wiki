@@ -5,7 +5,8 @@ Gainlo link: http://blog.gainlo.co/index.php/2016/05/24/design-a-recommendation-
 a) User based Collaborative filtering (User A and User B bought/liked an item, so they are similar. So recommend another item User B bought to user A)
 b) Item based collaborative filering ( User A bought X, recommend other items bought by users who bought item X or items similar to X)
 
-2) Key things to consider for recommending videos(taking youtube example)
+2) Key things to consider for recommending videos(taking youtube example),
+
 Explicit inputs:
  a) Videos liked by the user
  b) Videos  watched by the user.
