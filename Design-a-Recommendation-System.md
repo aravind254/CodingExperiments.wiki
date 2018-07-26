@@ -12,6 +12,7 @@ Explicit inputs:
  c) Channels subscribed by the user.
  d) Video title/category etc.
  e) Freshness of the videos.
+ f) Popularity of a video/channel(likes/shares/comments/subscription).
 
 Implicit inputs: (more important for interviews)
  a)  If a video was watched only partially this could be a negative sign.
