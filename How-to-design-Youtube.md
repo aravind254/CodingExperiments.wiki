@@ -1,3 +1,5 @@
+Gainlo link: http://blog.gainlo.co/index.php/2016/10/22/design-youtube-part/
+
 **Features:**
 1) Upload video - Y
 2) Download video- N
@@ -78,4 +80,3 @@ Database:
 by CDN and it reduces the hops needed to fetch the video for the end user.
 
 Recommendation system:
-
