@@ -65,7 +65,9 @@ Client<-> LoadBalancer<->ApplicationServer<->Cache<->DB
 
 **Deep Dive:**
 1) Is Sharding Needed? Yes. 
-2) Highly Available Database
+2) NoSQL vs SQL? Pick NoSQL as data is distributed across several clusters.
+3) Highly Available Database Design. Consistency Hashing etc.
+4) Recommendation system. 
 
 
 
