@@ -57,11 +57,11 @@ _Disk Storage Needed_:
 
 * Message Flow for these APIs.
 
-1. From User to Application Server(Upload/Like/Subscribe)
-Client<-> LoadBalancer<->ApplicationServer<->Cache<->DB
+> 1. From User to Application Server(Upload/Like/Subscribe)
+> Client<-> LoadBalancer<->ApplicationServer<->Cache<->DB
 
-2. From Application Server to User(Fetch)
-Client<-> LoadBalancer<->ApplicationServer<->Cache<->DB
+> 2. From Application Server to User(Fetch)
+> Client<-> LoadBalancer<->ApplicationServer<->Cache<->DB
 
 **Deep Dive:**
 1) Is Sharding Needed? Yes. 
