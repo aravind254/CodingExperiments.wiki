@@ -78,5 +78,10 @@ Database:
 3) Highly Available Database Design. Consistency Hashing etc.
 4) Data storage for Images/videos? Use CDN's to reduce latency and increase availability. Videos are replicated
 by CDN and it reduces the hops needed to fetch the video for the end user.
+Popular Vs long tailed videos(videos that have just <20 views a day). CDNs can be used to replicate and store popular videos. CDN for all the long tailed videos can get expensive.
+long tailed videos, can be hosted directly by youtube.
+
 
 Recommendation system:
+
+
