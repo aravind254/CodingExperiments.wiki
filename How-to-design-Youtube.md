@@ -15,6 +15,7 @@ _Disk Storage Needed_:
 > 1) Average video size - 100MB
 > 2) Number of users - 2 Billion
 > 3) Average Uploads per day(Assuming 10% of the users upload every day) - 200 Million
+> 4) Lets say the Max Upload limit for a video is -  1 GB.
 > With these assumptions, the content size per day = (200*10^6)*(100*10^6) = 20 * 10^15 = 20 Peta Bytes
 > Content size for 10 years = 20 PB * (365 * 10) = 73000 PB = 73 ExaByte
 
@@ -30,8 +31,27 @@ _Disk Storage Needed_:
 > 3) Availability - This is critical, being able to stream a video anytime is critical for a service like youtube.
 
 **High Level design:**
-APIS:
+APIs:
+1) UploadResult Upload(user_id,video_id,Content)
+2) FetchResult Fetch(user_id,video_id)
+3) LikeResult Like(user_id,video_id)
+4) SubscribeResult Subscribe(user_id,to_user_id)
+5) 
 
+struct UploadResult{
+  bool success;
+  int failureReason;
+};
+
+struct FetchResult{
+ bool success;
+ int failureReason;
+ Content data;
+ RecommendedContent recContent;
+};
+
+struct RecommendedContent{
+}
 
 
 **Deep Dive:**
