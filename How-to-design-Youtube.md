@@ -32,26 +32,31 @@ _Disk Storage Needed_:
 
 **High Level design:**
 APIs:
-1) UploadResult Upload(user_id,video_id,Content)
-2) FetchResult Fetch(user_id,video_id)
-3) LikeResult Like(user_id,video_id)
-4) SubscribeResult Subscribe(user_id,to_user_id)
-5) 
+> 1) UploadResult Upload(user_id,Content)
+> 2) FetchResult Fetch(user_id,video_id)
+> 3) LikeResult Like(user_id,video_id)
+> 4) SubscribeResult Subscribe(user_id,to_user_id)
 
-struct UploadResult{
-  bool success;
-  int failureReason;
-};
+> struct UploadResult{
+>   bool success;
+>   int failureReason;
+>   int video_id;
+> };
 
-struct FetchResult{
- bool success;
- int failureReason;
- Content data;
- RecommendedContent recContent;
-};
+> struct FetchResult{
+>  bool success;
+>  int failureReason;
+>  Content data;
+>  RecommendedContent recContent;
+> };
 
-struct RecommendedContent{
-}
+> struct RecommendedContent{
+>  vector<Content> data;
+>  int video_id;
+> }
+
+Message Flow for these APIs.
 
 
 **Deep Dive:**
+
