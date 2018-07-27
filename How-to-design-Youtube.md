@@ -6,6 +6,8 @@
 5) Comment on video - Y
 6) Subscribe to a user - N
 7) Recommendation of videos - Y (Basic recommendation system)
+8) Security - N
+9) View Count of video - Y
 
 **Estimation:**
 
@@ -72,8 +74,8 @@ Database:
 1) Is Sharding Needed? Yes. 
 2) NoSQL vs SQL? Pick NoSQL as data is distributed across several clusters.
 3) Highly Available Database Design. Consistency Hashing etc.
-4) Data storage for Images/videos?
+4) Data storage for Images/videos? Use CDN's to reduce latency and increase availability. Videos are replicated
+by CDN and it reduces the hops needed to fetch the video for the end user.
 
 Recommendation system:
-
 
