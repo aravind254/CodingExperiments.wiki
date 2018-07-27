@@ -64,10 +64,14 @@ _Disk Storage Needed_:
 > Client<-> LoadBalancer<->ApplicationServer<->Cache<->DB
 
 **Deep Dive:**
+Fault tolerance and Load distribution:
+
+Database:
 1) Is Sharding Needed? Yes. 
 2) NoSQL vs SQL? Pick NoSQL as data is distributed across several clusters.
 3) Highly Available Database Design. Consistency Hashing etc.
-4) Recommendation system. 
+4) Data storage for Images/videos?
 
+Recommendation system:
 
 
