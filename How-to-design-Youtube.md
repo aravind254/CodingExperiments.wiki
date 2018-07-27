@@ -31,7 +31,7 @@ _Disk Storage Needed_:
 > 3) Availability - This is critical, being able to stream a video anytime is critical for a service like youtube.
 
 **High Level design:**
-APIs:
+* APIs:
 > 1) UploadResult Upload(user_id,Content)
 > 2) FetchResult Fetch(user_id,video_id)
 > 3) LikeResult Like(user_id,video_id)
@@ -55,8 +55,12 @@ APIs:
 >  int video_id;
 > }
 
-Message Flow for these APIs.
+* Message Flow for these APIs.
+
+1. From User to Application Server(Upload/Like/Subscribe)
+Client->LoadBalancer->ApplicationServer->Cache->DB
+
+2. From Application Server to User(Fetch)
 
 
 **Deep Dive:**
-
