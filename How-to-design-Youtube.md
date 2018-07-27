@@ -19,10 +19,10 @@ _Disk Storage Needed_:
 > Content size for 10 years = 20 PB * (365 * 10) = 73000 PB = 73 ExaByte
 
 * User Profile Size 
-100kb per user * 2 Billion users = (100*10^3) * (2*10^9) = 200 * 10^12 = 200 TB.
+> 100kb per user * 2 Billion users = (100*10^3) * (2*10^9) = 200 * 10^12 = 200 TB.
 
 * Number of videos streaming at the same time:
-Lets say on an average 50% of the users are streaming at the same time.That is ~1Billion users are streaming at a given time.
+> Lets say on an average 50% of the users are streaming at the same time.That is ~1Billion users are streaming at a given time.
 
 **Design Goals:**
 
