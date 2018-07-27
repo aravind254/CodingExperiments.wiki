@@ -25,11 +25,13 @@ _Disk Storage Needed_:
 > Lets say on an average 50% of the users are streaming at the same time.That is ~1Billion users are streaming at a given time.
 
 **Design Goals:**
-
-
-
+> 1) Latency - This is critical.
+> 2) Consistency - If a few bytes are lost during streaming a video, this should be ok. As user can always go back and look at the video.
+> 3) Availability - This is critical, being able to stream a video anytime is critical for a service like youtube.
 
 **High Level design:**
+APIS:
+
 
 
 **Deep Dive:**
