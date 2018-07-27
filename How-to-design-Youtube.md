@@ -12,11 +12,11 @@
 _Disk Storage Needed_:
 
 * Video Size
-1) Average video size - 100MB
-2) Number of users - 2 Billion
-3) Average Uploads per day(Assuming 10% of the users upload every day) - 200 Million
-With these assumptions, the content size per day = (200*10^6)*(100*10^6) = 20 * 10^15 = 20 Peta Bytes
-Content size for 10 years = 20 PB * (365 * 10) = 73000 PB = 73 ExaByte
+> 1) Average video size - 100MB
+> 2) Number of users - 2 Billion
+> 3) Average Uploads per day(Assuming 10% of the users upload every day) - 200 Million
+> With these assumptions, the content size per day = (200*10^6)*(100*10^6) = 20 * 10^15 = 20 Peta Bytes
+> Content size for 10 years = 20 PB * (365 * 10) = 73000 PB = 73 ExaByte
 
 * User Profile Size 
 100kb per user * 2 Billion users = (100*10^3) * (2*10^9) = 200 * 10^12 = 200 TB.
