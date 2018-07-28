@@ -72,12 +72,13 @@ QPS:
   > On SQL DB, We would potentially have the following Tables.
 
 >  1) User Info Table
->  2) Product Info Table
+>  2) Product Info Table (Can include category of the product, Company of the product)
 >  3) User-Product Table
->  4) Product - Product table
+>  4) Product - Product table (Similar products Relationship)
 >  5) Company Info Table
 >  6) Product - Company Table
 >  7) Order Table
+
 
 >  On NOSQL, we will have data stored based on the Queries to ensure low latency
 >  1) Search(productPrefix)   
@@ -89,7 +90,6 @@ QPS:
 * **Cache:**
 When User searches for product all the similar products can also be cached. So subsequent queries will be faster
 If needed we can talk about Cache policy, Type of cache etc
-
 
 
 
