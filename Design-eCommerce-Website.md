@@ -34,7 +34,8 @@ QPS:
 **Design Goals**
 > 1) Latency : This is critical to provide a good user experience with shopping
 > 2) Consistency : Consistency is extremely critical when it comes to eCommerce Website. We don't want to charge the customer's card twice for example or we don't want to bill the customer but not ship the product.
-> 3) Availability : Availability is important, but if a choice needs to be made between Consistency and availability, consistency should be given priority.
+> 3) Availability : Availability is important, but if a choice needs to be made between Consistency and availability, consistency should be given priority. This is debatable not being available means loss of revenue.
+So this is a business decision.
 
 **High Level Design**
 * APIs
@@ -72,6 +73,7 @@ A row containing Laptop could have completely different set of columns/attribute
 >     R-> Number of successful reads from different nodes before considering read as successful.
 >     P-> Number of nodes in the pool of nodes, responsible for the data.
 
+
 * Database Schema?
   > On SQL DB, We would potentially have the following Tables.
 
@@ -94,6 +96,23 @@ A row containing Laptop could have completely different set of columns/attribute
 * **Cache:**
 When User searches for product all the similar products can also be cached. So subsequent queries will be faster
 If needed we can talk about Cache policy, Type of cache etc
+
+**Concurrency**
+* Pessimistic Concurrency Control(PCC): Lock table for every update. Very costly and slow. 
+* Optimistic Concurrency Control(OCC) : Check state in table before updating. If state is different from what it was when it was read earlier, roll back and repeat operation. Now again try to update.
+
+* For a company like Amazon. has 1000s of products, its unlikely that the same product would be ordered by different users at the same time. So limited concurrency issues for products.
+If there are huge number of conflicts that PCC might be better. As in OCC there will be lot of rollbacks and this could be expensive.
+
+**Consistency Vs Availability:**
+To increase availability data is replicated across different servers. 
+Lets say 2 people try to buy the same book and end up with 2 different servers. Now if the 2 servers are unable to talk to each other, then if availability is chosen over consistency then both of them will end up buying the same book.
+What are the ways to resolve this conflict?? One way is to reach out to user to explain the issue or reach out to the company to fill this order for book. Are there better ways to solve this?
+
+Eventual consistency: Eventually the system will have consistent data.
+
+
+
 
 
 
