@@ -49,12 +49,12 @@ QPS:
 > Client->LB->AppServer->Cache->DB
 
 **Deep Dive**
-**Application Server:**
+* **Application Server:**
 > Fault Tolerance:
 > LB could be done using consistency hashing to distribute the load evenly and also give the benefit of adding/removing Application server.
 > Client->LB->AppServer->Cache->DB
 
-**Database:**
+* **Database:**
 * Sharding Needed? Yes
 * NoSQL vs SQL?
   * There are lot of relationships. From this perspective MySQL is better
@@ -84,7 +84,7 @@ Product Prefix --> a) All the product that match this prefix b) A list of simila
 ???
 ???
 
-**Cache:**
+* **Cache:**
 When User searches for product all the similar products can also be cached. So subsequent queries will be faster
 If needed we can talk about Cache policy, Type of cache etc
 
