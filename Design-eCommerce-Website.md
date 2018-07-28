@@ -62,6 +62,10 @@ QPS:
 >      UserId->Products bought,Product-> Similar Product, Product->Company, UserId->Card Details.
 >    * There is lot of data, so sharing is needed. Running joins across machines could be difficult with MySQL.From this perspective NoSQL is better.
 >   * Given we want the latency to be as low as possible, it would be beneficial to store all the data we need in the same place. So NoSQL database might be better for this. Also joins on SQL across machine can have high latency.
+>   * Lets take Products as example. There could be 100s of product and a number of columns could be needed to describe each product. For example Laptop might need a different set of columns to describe it and a Book might need a completely different set of columns to describe it. So if we store info in MySQL this could be lead to 100s or even 1000s of column. Why not use one table per category? This then introduces complexity of maintaining & joining multiple tables to get our results. 
+NoSQL is great for this. NoSQL is more like a row of JSON object. So the columns are not fixed.
+A row containing Laptop could have completely different set of columns/attributes and another row could contain books and its attributes. All of this could be in same table.
+
 >    * Lets go with NoSQL for this example. But Can we not have denormalized SQL to avoid Joins and improve with latency?
 >    * Given that we have Consistency as one of the design goals, we can design a Highly consistent database. This can be done using Consistency hashing with W+R>P. This requirement guarantees that we read the latest info that was written to the DB.
 >     W-> Number of successful writes from different nodes before considering writes as successful
@@ -90,7 +94,6 @@ QPS:
 * **Cache:**
 When User searches for product all the similar products can also be cached. So subsequent queries will be faster
 If needed we can talk about Cache policy, Type of cache etc
-
 
 
 
