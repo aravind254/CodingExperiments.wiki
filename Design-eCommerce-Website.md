@@ -55,39 +55,38 @@ QPS:
 > Client->LB->AppServer->Cache->DB
 
 * **Database:**
-* Sharding Needed? Yes
+* Sharding Needed? Yes. We can talk about Sharing scheme etc.
 * NoSQL vs SQL?
-  * There are lot of relationships. From this perspective MySQL is better
-    UserId->Products bought,Product-> Similar Product, Product->Company, UserId->Card Details.
-  * There is lot of data, so sharing is needed. Running joins across machines could be difficult with MySQL.From this perspective NoSQL is better.
-  * Given we want the latency to be as low as possible, it would be beneficial to store all the data we need in the same place. So NoSQL database might be better for this. Also joins on SQL across machine can have high latency.
-  * Lets go with NoSQL for this example. But Can we not have denormalized SQL to avoid Joins and improve with latency?
-* Given that we have Consistency as one of the design goals, we can design a Highly consistent database. This can be done using Consistency hashing with W+R>P. This requirement guarantees that we read the latest info that was written to the DB.
-W-> Number of successful writes from different nodes before considering writes as successful
-R-> Number of successful reads from different nodes before considering read as successful.
-P-> Number of nodes in the pool of nodes, responsible for the data.
+>    * There are lot of relationships. From this perspective MySQL is better
+>      UserId->Products bought,Product-> Similar Product, Product->Company, UserId->Card Details.
+>    * There is lot of data, so sharing is needed. Running joins across machines could be difficult with MySQL.From this perspective NoSQL is better.
+>   * Given we want the latency to be as low as possible, it would be beneficial to store all the data we need in the same place. So NoSQL database might be better for this. Also joins on SQL across machine can have high latency.
+>    * Lets go with NoSQL for this example. But Can we not have denormalized SQL to avoid Joins and improve with latency?
+>    * Given that we have Consistency as one of the design goals, we can design a Highly consistent database. This can be done using Consistency hashing with W+R>P. This requirement guarantees that we read the latest info that was written to the DB.
+>     W-> Number of successful writes from different nodes before considering writes as successful
+>     R-> Number of successful reads from different nodes before considering read as successful.
+>     P-> Number of nodes in the pool of nodes, responsible for the data.
 
 * Database Schema?
-On SQL DB, We would potentially have the following Tables.
+  > On SQL DB, We would potentially have the following Tables.
 
-1) User Info Table
-2) Product Info Table
-3) User-Product Table
-4) Product - Product table
-5) Company Info Table
-6) Product - Company Table
+>  1) User Info Table
+>  2) Product Info Table
+>  3) User-Product Table
+>  4) Product - Product table
+>  5) Company Info Table
+>  6) Product - Company Table
 
-On NOSQL, we will have data stored based on the Queries to ensure low latency
-1) Search(productPrefix)   
-Product Prefix --> a) All the product that match this prefix b) A list of similar products that could be used for recommendation.
-2) User_Id & all the Card_id can be together to be used for Payment
-???
-???
+>  On NOSQL, we will have data stored based on the Queries to ensure low latency
+>  1) Search(productPrefix)   
+>  Product Prefix --> a) All the product that match this prefix b) A list of similar products that could be used for  recommendation.
+>  2) User_Id & all the Card_id can be together to be used for Payment
+>  ???
+>  ???
 
 * **Cache:**
 When User searches for product all the similar products can also be cached. So subsequent queries will be faster
 If needed we can talk about Cache policy, Type of cache etc
-
 
 
 
