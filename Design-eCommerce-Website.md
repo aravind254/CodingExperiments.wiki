@@ -8,6 +8,7 @@ Gainlo : http://blog.gainlo.co/index.php/2016/08/22/design-ecommerce-website-par
 > 5) Produce Rating/Reviews - Y
 > 6) Product Recommendation System( Basic version) - Y
 > 7) Product Search - Y
+> 8) List of Orders - Y
 
 **Estimation**
 Storage:
@@ -76,6 +77,7 @@ QPS:
 >  4) Product - Product table
 >  5) Company Info Table
 >  6) Product - Company Table
+>  7) Order Table
 
 >  On NOSQL, we will have data stored based on the Queries to ensure low latency
 >  1) Search(productPrefix)   
