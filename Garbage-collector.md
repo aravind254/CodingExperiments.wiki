@@ -1,6 +1,6 @@
 Gainlo Link: http://blog.gainlo.co/index.php/2016/07/25/design-a-garbage-collection-system-part-i/
 
-**1) Mark & Sweep **
+**1) Mark & Sweep**
 
 _Disadvantage:_ We need to lock the whole address space, during garbage collection and will result in Program Freeze.
 
