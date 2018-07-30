@@ -23,4 +23,6 @@
 17.robot.txt(1) Used by web Crawlers to know which parts of the website to crawl 2) Crawl frequency could also be part of this file and used by Web Crawlers to decide how often to crawl the website.)
 
 
-18. Bloom Filter
+18. Bloom Filter - Used Commonly for deduping(data deduplication) of URLs in a web crawler.
+
+
