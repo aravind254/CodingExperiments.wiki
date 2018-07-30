@@ -21,3 +21,6 @@
 16.RSS Feed - RSS (Rich Site Summary; originally RDF Site Summary; often called Really Simple Syndication) is a type of web feed[2] which allows users to access updates to online content in a standardized, computer-readable format. These feeds can, for example, allow a user to keep track of many different websites in a single news aggregator. (From Wiki)
 
 17.robot.txt(1) Used by web Crawlers to know which parts of the website to crawl 2) Crawl frequency could also be part of this file and used by Web Crawlers to decide how often to crawl the website.)
+
+
+18. Bloom Filter
