@@ -13,3 +13,4 @@
 13. Thundering herd problem
 14.  PoP - Points of Presence An Internet point of presence typically houses servers, routers, network switches, multiplexers, and other network interface equipment. It is typically located in a data center.
 15.HTTP Proxy
+16.RSS Feed - RSS (Rich Site Summary; originally RDF Site Summary; often called Really Simple Syndication) is a type of web feed[2] which allows users to access updates to online content in a standardized, computer-readable format. These feeds can, for example, allow a user to keep track of many different websites in a single news aggregator. (From Wiki)
