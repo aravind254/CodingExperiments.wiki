@@ -14,4 +14,5 @@ Gainlo link : http://blog.gainlo.co/index.php/2016/06/29/build-web-crawler/
 2) Avoiding Infinite Loops
 3) Frequency of Crawling
 4) Scalability
+5) DNS lookup bottleneck
 
