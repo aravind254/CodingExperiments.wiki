@@ -47,7 +47,6 @@ c) Schema?
 3) Live edits and simultaneous views?
 a) How do live edits work? How all the users are able to see the updates live?
 Lets say 2 users are editing at same time, then revision history needs to be tracked and operational transformation might have to happen to let people work together on the same document.
-
 https://en.wikipedia.org/wiki/Operational_transformation
 
 4) Access control:
