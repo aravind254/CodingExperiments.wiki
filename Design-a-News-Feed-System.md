@@ -59,6 +59,7 @@ Client<-> LB<-> App Server<-> Cache <-> DB
 
 4) Feed storage/retrieval logic:
 a) When a user uploads a feed( image/video etc) can be stored in a blobstore and links could be placed in table1 to enable easy retrieval.When user feeds are text this could directly stored in table1.
+When a high profile user with a lot of friends uploads a feed, pushing(Fan out) this info to Table1 for all his followers can be very expensive operation. So in this case we can do this in batches, instead of updating all his/her followers at the same time or we can allow his/her followers to pull this info.
 b) When user requests for feed, we just have to go Table1 in the relevant shard for this user and retrieve the data.
 
 5) Feed priority logic:
