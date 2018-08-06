@@ -41,19 +41,21 @@ Client<-> LB<-> App Server<-> Cache <-> DB
 2) Fault tolerance : Multiple Application Servers
 
 3) DataBase:
-a) Sharding? Yes given the amount of data, we have to shard the data. Sharding could be done based on user_id.
-b) SQL vs NoSQL? Given latency requirement, amount of data to be managed and consistency not being a requirement,NoSQL seems to be a better fit for this system.
-If there are any billing aspects, then we could consider using MySQL for this specific purpose to guarantee consistency.
-c) Database schema? 
-i)   The feeds for a user could be arranged in priority order to enable easily retrieval.
-ii)  When a user upload his feed, Table1 needs to be updated with the link to that feedInfo.
-iii) User1,User2 could be in a different shards. But they could have common friends. 
-Now when the common friends upload a feed this data has to be replicated and updated on both the shards to enable easy/quick retrieval. But this increases the amount of storage needed? 
-How can we solve this issue?  May  be we can store all the images/videos in a Blobstore and only store links to them in the Table1. This will reduce the space needed, but also should not increase latency too much.
+> a) Sharding? Yes given the amount of data, we have to shard the data. Sharding could be done based on user_id.
 
-_Relevant Feed Info for user(Table1):_
-User1  Friend0Feed1:timestamp Friend1Feed0:timestamp Friend0Feed10:timestamp .....
-User2  Friend0Feed:timestamp Friend1Feed:timestamp Friend2Feed:timestamp .....
+> b) SQL vs NoSQL? Given latency requirement, amount of data to be managed and consistency not being a requirement,NoSQL seems to be a better fit for this system.
+> If there are any billing aspects, then we could consider using MySQL for this specific purpose to guarantee consistency.
+
+> c) Database schema? 
+> i)   The feeds for a user could be arranged in priority order to enable easily retrieval.
+> ii)  When a user upload his feed, Table1 needs to be updated with the link to that feedInfo.
+> iii) User1,User2 could be in a different shards. But they could have common friends. 
+> Now when the common friends upload a feed this data has to be replicated and updated on both the shards to enable easy/quick retrieval. But this increases the amount of storage needed? 
+> How can we solve this issue?  May  be we can store all the images/videos in a Blobstore and only store links to them in the Table1. This will reduce the space needed, but also should not increase latency too much.
+
+> _Relevant Feed Info for user(Table1):_
+> User1  Friend0Feed1:timestamp Friend1Feed0:timestamp Friend0Feed10:timestamp .....
+> User2  Friend0Feed:timestamp Friend1Feed:timestamp Friend2Feed:timestamp .....
 
 4) Feed storage/retrieval logic:
 a) When a user uploads a feed( image/video etc) can be stored in a blobstore and links could be placed in table1 to enable easy retrieval.When user feeds are text this could directly stored in table1.
