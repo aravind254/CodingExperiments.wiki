@@ -6,3 +6,5 @@
 * https://jack-vanlightly.com/blog/2017/12/3/rabbitmq-vs-kafka-series-introduction
 5) Zookeeper basics,
 * https://www.tutorialspoint.com/zookeeper/index.htm
+6) Scalability Bottlenecks:
+http://highscalability.com/blog/2014/5/12/4-architecture-issues-when-scaling-web-applications-bottlene.html
