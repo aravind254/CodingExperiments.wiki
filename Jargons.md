@@ -25,4 +25,5 @@
 
 18. Bloom Filter - Used Commonly for deduping(data deduplication) of URLs in a web crawler.
 
+19. Operational transformation (OT) is a technology for supporting a range of collaboration functionalities in advanced collaborative software systems. OT was originally invented for consistency maintenance and concurrency control in collaborative editing of plain text documents.
 
