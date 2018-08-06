@@ -10,3 +10,5 @@
 http://highscalability.com/blog/2014/5/12/4-architecture-issues-when-scaling-web-applications-bottlene.html
 7) Thread Pool:
 http://venkateshcm.com/2014/05/How-To-Determine-Web-Applications-Thread-Poll-Size/
+8) Caching:
+http://venkateshcm.com/2014/05/Caching-To-Scale-Web-Applications/
