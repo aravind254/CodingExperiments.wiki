@@ -27,3 +27,4 @@
 
 19. Operational transformation (OT) is a technology for supporting a range of collaboration functionalities in advanced collaborative software systems. OT was originally invented for consistency maintenance and concurrency control in collaborative editing of plain text documents.
 
+20. CRUD. In computer programming, create, read, update, and delete[1] (CRUD) are the four basic functions of persistent storage.
