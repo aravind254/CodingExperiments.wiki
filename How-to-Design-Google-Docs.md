@@ -1,3 +1,5 @@
+Gainlo link: http://blog.gainlo.co/index.php/2016/03/22/system-design-interview-question-how-to-design-google-docs/
+
 **Features:**
 1) Store documents.
 2) Share documents with other users with different permissions.
@@ -23,6 +25,8 @@ Lets say upto 100 people can view the document at the same time.
 1) Latency - Critical. Since people are collaborating on a documents live, we would want the writes to be immediately seen by all the people involved.
 2) Consistency - Critical, we would want all the viewers to see the same information when collaborating live.
 For shared documents, that are meant to be viewed after edits it may be ok to have some delays or inconsistencies.
+Also for storage permissions, we want all the machines to have the same permissions for a folder/file.
+
 3) Availability - Important, But consistency should be chosen over availability to enable collaboration.
 
 **High Level Design:**
@@ -42,10 +46,19 @@ c) Schema?
 
 3) Live edits and simultaneous views?
 a) How do live edits work? How all the users are able to see the updates live?
+Lets say 2 users are editing at same time, then revision history needs to be tracked and operational transformation might have to happen to let people work together on the same document.
+
+https://en.wikipedia.org/wiki/Operational_transformation
+
+4) Access control:
+a) This can be complicated at scale. For example lets say a user needs to be removed from a list of people who can 
+access a folder, then this needs to propagated to all the children in the folder. Latency here might be critical.
+b) Consistency: When there are multiple replicas of a document and the permissions are updated, it might be difficult and time consuming to  keep the consistency for all the documents permissions at same time.
+
+5) Google Offline feature?
+Cache documents on a local machine and push when connected to internet? Not exactly sure.
 
 
-4) Google Offline feature?
  
-
 
 
