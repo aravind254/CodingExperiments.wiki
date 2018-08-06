@@ -1,9 +1,9 @@
 **Features:**
-1) Store documents
-2) Share documents with other users.
+1) Store documents.
+2) Share documents with other users with different permissions.
 3) Edit/Work together on a shared document.
 4) Allow all the different editing options similar to Microsoft word.
-5) Document types? only text.
+5) Google Docs Offline Feature support?
 
 
 **Estimation:**
@@ -31,7 +31,21 @@ Result UpdateDocument(user_id)
 Result SaveDocument(user_id,docName)
 Result ShareDocument(user_id,toUsers)
 
-2) Message Flow
-
+2) Message Flow:
 
 **DeepDive:**
+1) Fault Tolerance:
+2) Storage:
+a) Sharding?
+b) SQL vs NOSQL? 
+c) Schema?
+
+3) Live edits and simultaneous views?
+a) How do live edits work? How all the users are able to see the updates live?
+
+
+4) Google Offline feature?
+ 
+
+
+
