@@ -16,3 +16,8 @@ The conditional request headers include:
 * If-Match
 * If-None-Match
 * If-Range
+
+
+**Cache Control:** ( Copied from http://www.ntu.edu.sg/home/ehchua/programming/webprogramming/http_basics.html)
+
+The client can send a request header "Cache-control: no-cache" to tell the proxy to get a fresh copy from the original server, even thought there is a local cached copy. Unfortunately, HTTP/1.0 server does not understand this header, but uses an older request header "Pragma: no-cache". You could include both headers in your request.
