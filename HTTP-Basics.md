@@ -11,8 +11,8 @@ a) Client can request for the TCP connection to be closed after HTTP response is
 
 In all the previous examples, the server returns the entire document if the request can be fulfilled (i.e. unconditional). You may use additional request header to issue a "conditional request". For example, to ask for the document based on the last-modified date (so as to decide whether to use the local cache copy), or to ask for a portion of the document (or range) instead of the entire document (useful for downloading large documents).
 The conditional request headers include:
-If-Modified-Since (check for response status code "304 Not Modified").
-If-Unmodified-Since
-If-Match
-If-None-Match
-If-Range
+* If-Modified-Since (check for response status code "304 Not Modified").
+* If-Unmodified-Since
+* If-Match
+* If-None-Match
+* If-Range
