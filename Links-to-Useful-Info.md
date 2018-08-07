@@ -19,3 +19,7 @@ https://www.youtube.com/watch?v=ohY33hHqzws
 
 10) DNS:
 https://www.youtube.com/watch?v=UaeqyjmYe6k
+
+11) Scalability By Akamai(CDN)
+https://www.youtube.com/watch?v=aX1cKSThY48
+
