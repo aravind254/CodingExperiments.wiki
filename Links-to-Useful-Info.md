@@ -23,3 +23,5 @@ https://www.youtube.com/watch?v=UaeqyjmYe6k
 11) Scalability By Akamai(CDN)
 https://www.youtube.com/watch?v=aX1cKSThY48
 
+12)TCP
+http://packetlife.net/blog/2010/aug/4/tcp-windows-and-window-scaling/
