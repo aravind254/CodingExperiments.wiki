@@ -24,4 +24,5 @@ https://www.youtube.com/watch?v=UaeqyjmYe6k
 https://www.youtube.com/watch?v=aX1cKSThY48
 
 12)TCP
-http://packetlife.net/blog/2010/aug/4/tcp-windows-and-window-scaling/
+Flow Control: http://packetlife.net/blog/2010/aug/4/tcp-windows-and-window-scaling/
+Congestion Control : https://www.youtube.com/watch?v=cPLDaypKQkU
