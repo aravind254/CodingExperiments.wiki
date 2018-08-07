@@ -13,3 +13,6 @@ http://venkateshcm.com/2014/05/How-To-Determine-Web-Applications-Thread-Poll-Siz
 8) Caching:
 http://venkateshcm.com/2014/05/Caching-To-Scale-Web-Applications/
 http://venkateshcm.com/2014/06/Web-Application-Cache/
+
+9) Dynamic Web Page caching:
+https://www.youtube.com/watch?v=ohY33hHqzws
