@@ -3,6 +3,7 @@ http://blog.gainlo.co/index.php/2016/02/17/system-design-interview-question-how-
 
 **HighScalbility links:**
 http://highscalability.com/blog/2013/7/8/the-architecture-twitter-uses-to-deal-with-150m-active-users.html
+https://www.infoq.com/presentations/Twitter-Timeline-Scalability
 
 # Few Qs to think about:
 1) When users followed a lot of people, fetching and rendering all their feeds can be costly. How to improve this?
@@ -18,5 +19,30 @@ http://highscalability.com/blog/2013/7/8/the-architecture-twitter-uses-to-deal-w
 
 Features:
 
-User TimeLine:  Tweets sent by the user
+User TimeLine:  Tweets sent by the user.
 Home TimeLine:  Tweets of the people followed by me.
+Targeted TimeLine:  User requesting data going to Twitter.com ( a REST API call) (Pull based)
+Query Timeline: Search (Pull based)
+
+Push based:
+If you open a socket to Twitter, twitter can push Tweets out as they come in.
+
+
+**Fanout High Level Architecture:**
+
+1) Celebrity Tweets. Tweet  ID is generated and Tweet is inserted in the Redis.
+2) Fanout Daemon queries SocialGraph(Figuers out all Followers)
+3) TweetId is Updated for all the active followers in the Redis cluster. 
+
+
+The User timeline is the only think that is stored in the Disk.
+The Home timeline is only kept in the Redis. Only active users( users who have been active using Twitter with the past 30 days) are kept in the Redis. Per User only 800 tweets(in the hometimelime) are kept in the Redis.
+If a user is not active then his homefimeline falls out of the Redis. If that user logs back in then, the reconstruction needs to happen by querying the disk for the tweets of everyone he/she follows.
+
+
+
+
+
+
+
+
