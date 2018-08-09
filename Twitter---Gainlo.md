@@ -34,6 +34,8 @@ If you open a socket to Twitter, twitter can push Tweets out as they come in.
 2) Fanout Daemon queries SocialGraph(Figuers out all Followers)
 3) TweetId is Updated for all the active followers in the Redis cluster. 
 
+Fanout's can be really slow for people with millions of followers, so not fanning out for these users and instead we can add these to the homefimeline of the followers when they try to check twitter. 
+
 
 The User timeline is the only think that is stored in the Disk.
 The Home timeline is only kept in the Redis. Only active users( users who have been active using Twitter with the past 30 days) are kept in the Redis. Per User only 800 tweets(in the hometimelime) are kept in the Redis.
@@ -41,9 +43,9 @@ If a user is not active then his homefimeline falls out of the Redis. If that us
 
 
 
+
 Twitter is mainly a consumption mechanism: 300K read queries per sec.  
 Only 6000 Write request per sec.
-
 
 
 
