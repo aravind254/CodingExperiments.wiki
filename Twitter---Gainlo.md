@@ -14,3 +14,9 @@ http://highscalability.com/blog/2013/7/8/the-architecture-twitter-uses-to-deal-w
 7) How to design Moments? ( Categorize tweets/Articles into sports/politics etc. Next rank these)
 8) How to design Search feature in Twitter? (Indexing,Ranking,Retrieval)\
 9) Random ID generator to provide Unique Ids to users in a distributed system(http://blog.gainlo.co/index.php/2016/06/07/random-id-generator/)
+
+
+Features:
+
+User TimeLine:  Tweets sent by the user
+Home TimeLine:  Tweets of the people followed by me.
