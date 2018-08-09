@@ -41,6 +41,9 @@ If a user is not active then his homefimeline falls out of the Redis. If that us
 
 
 
+Twitter is mainly a consumption mechanism: 300K read queries per sec.  
+Only 6000 Write request per sec.
+
 
 
 
