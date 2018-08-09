@@ -9,4 +9,5 @@ http://blog.gainlo.co/index.php/2016/02/17/system-design-interview-question-how-
 5) How to list Trending Topics? (High Freq Tweets in the past N Hours, Ranking these could be based on other factors like retweets, likes, popularity of the author etc)
 6) Who to Follow? (Could be celebrities, Followers of Followers etc)
 7) How to design Moments? ( Categorize tweets/Articles into sports/politics etc. Next rank these)
-8) How to design Search feature in Twitter? (Indexing,Ranking,Retrieval)
+8) How to design Search feature in Twitter? (Indexing,Ranking,Retrieval)\
+9) Random ID generator to provide Unique Ids to users in a distributed system(http://blog.gainlo.co/index.php/2016/06/07/random-id-generator/)
