@@ -5,6 +5,8 @@ Scalability Link : http://highscalability.com/blog/2011/12/6/instagram-architect
 2) Share pictures/Videos with Followers.
 3) Ability to comment/like pictures in a users feed.
 4) Explore different categories (sports/news/entertainment etc) and a) find channels to follow or b) just watch vides/pictures.
+5) Random ID generator to provide Unique Ids to users in a distributed system(http://blog.gainlo.co/index.php/2016/06/07/random-id-generator/)
+
 
 BottleNecks:
 1) Users who follow many others users. 
