@@ -1,4 +1,8 @@
 **External merge sort[edit]** ( From Wiki)
+
+https://en.wikipedia.org/wiki/External_sorting
+
+
 One example of external sorting is the external merge sort algorithm, which is a K-way merge algorithm. It sorts chunks that each fit in RAM, then merges the sorted chunks together.[1][2]
 The algorithm first sorts M items at a time and puts the sorted lists back into external memory. It then recursively does a 
 M
