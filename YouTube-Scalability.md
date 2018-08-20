@@ -1,2 +1,7 @@
 https://www.youtube.com/watch?v=w5WVu624fY8
 
+**Key Points:**
+1) CDNs handle the popular content and they server out of memory
+2) Long tailed content(views <100) are served from Youtube servers. These have a random access of different videos and caching all of them in memory may not be feasible. This results in Random disk seeks ( SATA Tweaks) ( Due to randomness in the  access for long tailed content)
+3) Thumbnails are interesting as any YouTube page has huge number of Thumbnails. For example if you search something then huge list of videos are shown i.e a lot of thumbnails. So Number of Req per second is high.
+
