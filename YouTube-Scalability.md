@@ -9,3 +9,4 @@ https://www.youtube.com/watch?v=w5WVu624fY8
 6) One Master multiple client replicas are used. Replicas lag the master.
 7) Search in YouTube
 8) Personalized recommendation based on what the users have watched.
+9) Videos might have to be removed, if there is some copyright violation.
