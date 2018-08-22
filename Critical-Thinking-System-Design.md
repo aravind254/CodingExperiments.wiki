@@ -6,3 +6,12 @@
 
 
 Data Partioning : Range Based Partioning or Hash Based Partioning ( Improved using consistency hashing)
+
+
+**Design Goals**: 
+1)Consistency 
+2) Availability 
+3) Latency 
+4) Reliability(For example uploaded photos should never be lost) 
+5) Access Pattern(Read or Write heavy? What should it be optimized for ? For example Twitter/Instagram are ready heavy and should be optimized for Read)
+
