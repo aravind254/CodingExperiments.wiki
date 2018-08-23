@@ -3,6 +3,8 @@
 3) Memory(RAM)/Disk Storage/QPS/Bandwidth
 4) Malicious attack or overloading caused by one user(URL Service for example)
 5) Access Pattern for the website (Read/Write heavy?)
+6) Mobile Application/Web Application?
+7) Sending Notification to mobile users might be expensive due to cellular data, be mindful of this.
 
 
 Data Partioning : Range Based Partioning or Hash Based Partioning ( Improved using consistency hashing)
